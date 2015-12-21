@@ -13,7 +13,7 @@ Cette librairie permet de remplacer des parties variables d'une String par des v
 ## Mise en place
 
 * [[Intégration|Intégration de codjo-variable]] dans un projet
-* [[Utilisation|http://wp-sic:8080/sic/docs/codjo-variable/apidocs/index.html]] de la librairie
+* Utilisation de la librairie
 
 ## Utilisation avancée
 
